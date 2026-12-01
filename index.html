@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive exploration of how early modern maps and texts imagined pre-Roman Britain through shared place names.">
+  <title>Maps as Countertexts | Early Modern Toponymy</title>
+  <style>
+    :root{color-scheme:light;--ink:#28231e;--muted:#665d51;--paper:#f7f4ed;--line:#ddd5c8;--accent:#8a472f;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.55}header{padding:clamp(2rem,6vw,5rem) max(1.25rem,calc((100% - 1180px)/2));padding-right:max(1.25rem,calc((100% - 1180px)/2));border-bottom:1px solid var(--line)}.eyebrow{text-transform:uppercase;letter-spacing:.13em;color:var(--accent);font-size:.76rem;font-weight:700}h1,h2{font-family:var(--serif);line-height:1.1}h1{font-size:clamp(2.5rem,6vw,5rem);max-width:950px;margin:.65rem 0 1rem;letter-spacing:-.035em}header p{max-width:760px;font-size:1.12rem;color:var(--muted);margin:0}.wrap{max-width:1180px;margin:auto;padding:2rem 1.25rem}.intro{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(230px,.6fr);gap:2rem;align-items:center}.intro h2{font-size:2rem;margin:.25rem 0 .75rem}.intro p{color:var(--muted);margin:.5rem 0}.actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem}.button{display:inline-block;background:var(--accent);color:white;text-decoration:none;padding:.8rem 1.15rem;border-radius:3px;font-weight:650}.button.secondary{background:transparent;color:var(--accent);border:1px solid var(--accent)}.facts{border-left:2px solid var(--line);padding-left:1.25rem;color:var(--muted);font-size:.95rem}.facts strong{color:var(--ink)}.map-shell{margin-top:1rem;border:1px solid var(--line);background:#fff;box-shadow:0 10px 35px #30241412}.map-shell iframe{display:block;width:100%;height:min(78vh,850px);min-height:520px;border:0}.map-caption{padding:.7rem 1rem;border-top:1px solid var(--line);font-size:.86rem;color:var(--muted)}footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.25rem max(1.25rem,calc((100% - 1180px)/2));color:var(--muted);font-size:.85rem}a:focus-visible{outline:3px solid #db9d37;outline-offset:3px}@media(max-width:720px){.intro{grid-template-columns:1fr}.facts{border-left:0;border-top:1px solid var(--line);padding:1rem 0 0}.map-shell iframe{min-height:620px;height:78vh}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Digital humanities · Interactive map</div>
+  <h1>Maps as Countertexts and Texts as Countermaps</h1>
+  <p>A toponymic exploration of early modern literary representations of the pre-Roman British Isles.</p>
+</header>
+<main class="wrap">
+  <section class="intro" aria-labelledby="about-title">
+    <div>
+      <h2 id="about-title">Explore place names across map and text</h2>
+      <p>This project brings a 1695 map of Roman Britain into conversation with early modern poetry, drama, and historiography. Explore the map’s place names, compare historical variants, and follow textual appearances across genres.</p>
+      <p>Toponym intensity and co-occurrence views reveal where texts concentrate their attention and which places they bring into relation. These patterns offer another way to read the spatial assumptions carried by maps and literature.</p>
+      <div class="actions"><a class="button" href="map/index.html">Open the map full screen</a><a class="button secondary" href="#interactive-map">Explore it below</a></div>
+    </div>
+    <aside class="facts" aria-label="Project details"><strong>Map source</strong><br>Robert Morden, <i>Britannia Romana</i>, in Camden’s <i>Britannia</i> (1695)<br><br><strong>Texts</strong><br>Early modern poetry, drama, and historiography<br><br><strong>Methods</strong><br>Toponym gazetteer · Intensity analysis · Co-occurrence networks</aside>
+  </section>
+  <section id="interactive-map" aria-label="Interactive map">
+    <div class="map-shell"><iframe title="Interactive map of toponyms in Britannia Romana" src="map/index.html" loading="lazy" allowfullscreen></iframe><div class="map-caption">Select a point to inspect its toponym, variants, and textual appearances. Use the full-screen map for a larger view.</div></div>
+  </section>
+</main>
+<footer>Created for DH 2027 · <a href="map/index.html">Open the interactive map</a></footer>
+</body>
+</html>
